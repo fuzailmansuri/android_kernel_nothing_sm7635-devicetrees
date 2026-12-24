@@ -63,7 +63,7 @@
 		dma-coherent;
 		qcom,fw-prefix;
 		qcom,wlan;
-		tsens = "sys-therm-3";
+		tsens = "wifi_ntc";
 		qcom,wlan-msa-fixed-region = <&wlan_msa_mem>;
 
 		vdd-aon-supply = <&S3B>;

@@ -78,7 +78,7 @@
 		qcom,fw-prefix;
 		qcom,wlan;
 		use-nv-mac;
-		tsens = "sys-therm-3";
+		tsens = "wifi_ntc";
 		qcom,wlan-msa-fixed-region = <&wlan_msa_mem>;
 		vdd-cx-mx-supply = <&S3B>;
 		qcom,vdd-cx-mx-config = <968000 1040000 0 0 1>;
